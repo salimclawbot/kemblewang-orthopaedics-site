@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Referrers - Dr Kemble Wang Orthopaedics</title>
+    <link rel="stylesheet" href="./assets/style.css" />
+    <script>
+      window.__activeSection = 'referers';
+    </script>
+  </head>
+  <body>
+    <header class="nav-shell">
+      <div class="topbar">
+        <a href="./index.html" class="brand" aria-label="Kemble Wang homepage">
+          <span class="brand-mark"><span class="brand-logo">K</span></span>
+          <span class="brand-copy">
+            <span class="brand-title">KEMBLE WANG - Upper Limb &amp; Trauma Surgeon</span>
+            <span class="brand-subtitle">MBBS (Hons), FRACS, FAOrthA</span>
+          </span>
+        </a>
+        <nav aria-label="Main navigation" class="primary-nav">
+          <a href="./index.html" data-section="home">Home</a>
+          <a href="./patient-info.html" data-section="patient">Patient/therapist info</a>
+          <a href="./about.html" data-section="about">About</a>
+          <a href="./research.html" data-section="research">Research</a>
+          <a href="./referers.html" data-section="referers">Referrers</a>
+          <a href="./contact.html" data-section="contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <h1>Referrers</h1>
+        <p>Appointments can be made by contacting:</p>
+        <p>
+          tel: <a href="tel:+61391165868">03 9116 5868</a><br />
+          fax: <a href="fax:+60386486880">03 8648 6880</a><br />
+          email: <a href="mailto:kwadmin@mos.org.au">kwadmin@mos.org.au</a>
+        </p>
+      </section>
+
+      <section class="section-card reveal">
+        <h2 class="section-title">Secure referral form</h2>
+        <form class="form" onsubmit="event.preventDefault(); alert('Thanks for your referral!');">
+          <input type="text" aria-label="Patient first name" placeholder="Patient's first name*" required />
+          <input type="text" aria-label="Patient surname" placeholder="Patient's surname*" required />
+          <input type="email" aria-label="Patient email" placeholder="Patient's email" />
+          <input type="tel" aria-label="Patient phone" placeholder="Patient's phone*" required />
+          <textarea rows="4" aria-label="Referring problem" placeholder="Referring problem*"></textarea>
+          <input type="text" aria-label="Special requests" placeholder="Special requests" />
+          <input type="text" aria-label="Referrer's name" placeholder="Referrer's name" />
+          <input type="text" aria-label="Provider number" placeholder="Provider number" />
+          <input type="email" aria-label="Referrer's email" placeholder="Referrer's email" />
+          <input type="text" aria-label="Referrer's number" placeholder="Referrer's number" />
+          <button type="submit">Submit referral</button>
+        </form>
+      </section>
+
+      <footer class="foot">
+        <p>©2022 Kemble Wang Orthopaedics</p>
+        <p class="footer-disclaimer">Disclaimer: All information provided on this webpage should be considered as general guidelines. Actual practice and (expected) outcomes may differ in your case. The contents has been created online for information purposes only. It is not intended to be a substitute for specific advice from either Kemble Wang or your other healthcare practitioners</p>
+      </footer>
+    </main>
+
+    <script src="./assets/scripts.js"></script>
+  </body>
+</html>
